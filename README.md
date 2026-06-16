@@ -72,7 +72,7 @@ Mening ismim **VIP** va men **Linux xavfsizlik olamida** hol-harakot qilayotgan 
 
 ![TryHackMe Level](https://tryhackme-badges.s3.amazonaws.com/Universe.exe/level.svg)
 ![TryHackMe Rank](https://tryhackme-badges.s3.amazonaws.com/Universe.exe/rank.svg)
-![TryHackMe Top 10%](https://tryhackme-badges.s3.amazonaws.com/Universe.exe/top10percent.svg)
+![TryHackMe Top 1%](https://tryhackme-badges.s3.amazonaws.com/Universe.exe/top1percent.svg)
 
 </div>
 
