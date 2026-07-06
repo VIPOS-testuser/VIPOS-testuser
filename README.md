@@ -11,13 +11,21 @@
 
 <br/>
 
-[![GitHub Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=15&height=260&section=header&text=VIP%20|%20Security%20Researcher&fontSize=48&fontColor=ffffff&animation=twinkle&fontAlignY=38&desc=Linux%20Distro%20Creator%20%E2%80%A2%20Penetration%20Testing%20Expert%20%E2%80%A2%20Open-Source%20Contributor&descAlignY=55&descAlign=50)](https://github.com/VIPOS-testuser)
+[![GitHub Banner](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=15&height=260&section=header&text=VIP%20|%20Security%20Researcher&fontSize=48&fontColor=ffffff&animation=twinkle&fontAlignY=38&desc=Linux%20Distro%20Creator%20%E2%80%A2%20Penetration%20Testing%20Expert%20%E2%80%A2%20Open-Source%20Contributor&descAlignY=55&descAlign=50)](https://github.com/Xorazmlik)
 
 </div>
 
 ---
 
 ## 🚀 Men Kimman?
+<div align="center">
+
+| **Mening familyam** | **V** |
+|:---:|:---:|
+| **Mening ismim** | **I** |
+| **Otamning ismi** | **P** |
+
+</div>
 
 <div align="center">
 
@@ -156,17 +164,17 @@ Mening **GitHub** sahifamda ko'plab security asbobları va CTF yechimları mavju
   <tr>
     <td align="center">
       <h4>📊 Eng ko'p ishlatiladigan tillar</h4>
-      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=VIPOS-testuser&theme=radical&layout=compact&hide_border=true&bg_color=0d1117&text_color=58a6ff&title_color=58a6ff" alt="Top Languages"/>
+      <img src="https://github-readme-stats.vercel.app/api/top-langs?username=Xorazmlik&theme=radical&layout=compact&hide_border=true&bg_color=0d1117&text_color=58a6ff&title_color=58a6ff" alt="Top Languages"/>
     </td>
     <td align="center">
       <h4>💪 GitHub Faoliyat</h4>
-      <img src="https://github-readme-stats.vercel.app/api?username=VIPOS-testuser&theme=radical&show_icons=true&hide_border=true&bg_color=0d1117&text_color=58a6ff&title_color=58a6ff&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
+      <img src="https://github-readme-stats.vercel.app/api?username=Xorazmlik&theme=radical&show_icons=true&hide_border=true&bg_color=0d1117&text_color=58a6ff&title_color=58a6ff&include_all_commits=true&count_private=true" alt="GitHub Stats"/>
     </td>
   </tr>
   <tr>
     <td align="center" colspan="2">
       <h4>🔥 Davamiylik Streaki</h4>
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=VIPOS-testuser&theme=radical&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&dates=58a6ff&sideLabels=58a6ff&sideNumbers=58a6ff" alt="Streak"/>
+      <img src="https://github-readme-streak-stats.herokuapp.com/?user=Xorazmlik&theme=radical&hide_border=true&background=0d1117&stroke=58a6ff&ring=58a6ff&fire=58a6ff&dates=58a6ff&sideLabels=58a6ff&sideNumbers=58a6ff" alt="Streak"/>
     </td>
   </tr>
 </table>
@@ -180,12 +188,12 @@ Mening **GitHub** sahifamda ko'plab security asbobları va CTF yechimları mavju
 <div align="center">
 
 [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white&label=Xorazmlik_2004)](https://t.me/Xorazmlik_2004)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&label=VIPOS-testuser)](https://github.com/VIPOS-testuser)
-[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&label=Xorazmlik)](https://tryhackme.com/p/Universe.exe)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white&label=Xorazmlik)](https://github.com/Xorazmlik)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white&label=Universe.exe)](https://tryhackme.com/p/Universe.exe)
 
 <br/>
 
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:parollogin107@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](#)
 
 </div>
@@ -238,7 +246,7 @@ Bilan bizning vazifamiz ikkinchi bo'lganida, birinchi bo'lganidagi o'yinarman. *
 
 > ### 🔐 *"Anglash — eng kuchli himoya."*
 
-```\n██████████████████████████████████████████\n█ Stay Curious • Stay Secure • Stay Free █\n██████████████████████████████████████████\n```
+
 
 ![Footer Animation](https://capsule-render.vercel.app/api?type=footing&color=gradient&customColorList=15&height=70&section=footer&text=Built%20with%20%F0%9F%92%BB%20and%20%E2%9D%A4%EF%B8%8F%20by%20VIP&fontSize=24&fontColor=ffffff&animation=twinkle)
 
@@ -250,7 +258,7 @@ Bilan bizning vazifamiz ikkinchi bo'lganida, birinchi bo'lganidagi o'yinarman. *
 
 **Status:** 🟢 Online va Faol
 
-![Profile Views](https://komarev.com/visitors?username=VIPOS-testuser&color=58A6FF)
+![Profile Views](https://komarev.com/visitors?username=Xorazmlik&color=58A6FF)
 ![Last Updated](https://img.shields.io/badge/Last%20Updated-Today-58A6FF?style=flat-square)
 
 </div>
